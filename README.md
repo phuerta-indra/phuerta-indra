@@ -29,3 +29,4 @@ Mis trabajos de la universidad (UAX) están en [mi otra cuenta de GitHub](https:
 
 ## 📊 Estadísticas
 ![Stats](https://github-readme-stats.vercel.app/api?username=phuerta-indra&show_icons=true)
+
